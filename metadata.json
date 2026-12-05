@@ -1,0 +1,8 @@
+{
+  "name": "FoodCompare — Direct Restaurant Pricing & Verified Comparison",
+  "description": "Indore direct restaurant pricing and verified cross-provider food price comparison platform with strict evidence governance, integer-paise cost breakdowns, and server-side RBAC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
